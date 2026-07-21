@@ -70,11 +70,15 @@ window#waybar {
 /* #cpu, */
 /* #battery, */
 /* #pulseaudio, */
-/* #custom-omarchy, */
-/* #custom-update { */
+/* #custom-omarchy { */
 /*   min-width: 12px; */
 /*   margin: 0 7.5px; */
 /* } */
+
+#custom-update {
+  min-width: 12px;
+  margin: 0 7.5px;
+}
 
 #tray {
   margin-right: 16px;

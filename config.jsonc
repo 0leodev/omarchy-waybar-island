@@ -6,9 +6,9 @@
   "height": 26,
   "width": 0,
   "modules-center": [
+    "custom/update",
     "clock#horizontal",
     "clock#vertical",
-    "custom/update",
     "custom/voxtype",
     "custom/screenrecording-indicator",
     "custom/idle-indicator",
